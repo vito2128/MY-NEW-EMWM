@@ -72,6 +72,7 @@ static char none_string[] = "none";
  *************************************<->***********************************/
 void ChangeBackdrop(WmWorkspaceData *pWS )
 {
+	return;
     if (pWS->backdrop.window) 
     {
 	if (pWS->backdrop.window == pWS->pSD->lastBackdropWin)
