@@ -1,0 +1,41 @@
+! XmSm app-defaults
+
+*windowManager: /usr/bin/emwm
+*launcher: /usr/bin/xmtoolbox
+
+*enableShade: True
+*enableLocking: True
+*enableSuspend: True
+*blankOnLock: True
+
+*blankTimeout: 400
+*lockTimeout: 600
+*lockOnSuspend: False
+*unlockScreenTimeout: 16
+
+*numLockState: KEEP
+
+*lockBackgroundColor: #516286
+! *lockBackgroundImage: 50_foreground
+
+*showShutdown: True
+*showReboot: True
+
+*primaryXineramaScreen: 0
+
+*password.renderTable: variable
+*renderTable.variable.fontType: FONT_IS_XFT
+*renderTable.variable.fontName: Undefined
+*renderTable.variable*fontSize: 20
+
+*lockedBy.renderTable: serif
+*renderTable.serif.fontType: FONT_IS_XFT
+*renderTable.serif.fontName: Undefined
+*renderTable.serif.fontSize: 20
+*renderTable.serif.fontStyle: Medium
+
+*renderTable: dialog
+*renderTable.dialog.fontType: FONT_IS_XFT
+*renderTable.dialog.fontName: Undefined
+*renderTable.dialog.fontSize: 20
+*renderTable: dialog
