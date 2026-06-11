@@ -52,3 +52,8 @@ Emwm*renderTable.icon.fontType: FONT_IS_XFT
 Emwm*renderTable.icon.fontName: Luxi Mono
 Emwm*renderTable.icon.fontSize: 10
 Emwm*renderTable.icon.fontStyle: Regular
+
+Emwm*iconImageMaximum: 256x256
+Emwm*iconImageMinimum: 32x32
+
+
